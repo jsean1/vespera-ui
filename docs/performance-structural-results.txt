@@ -1,0 +1,17 @@
+CHART 1000 objects: attached writes baseline=2900 optimized=0; 8 unchanged refreshes writes baseline=10000 optimized=0; changed refresh writes baseline=1250 optimized=400
+Chart construction baseline p50 3.883 ms, p95 9.143 ms, n=9
+Chart construction optimized p50 3.785 ms, p95 5.280 ms, n=9
+Same palette refresh baseline p50 0.411 ms, p95 0.575 ms, n=9
+Same palette refresh optimized p50 0.439 ms, p95 0.523 ms, n=9
+Changed palette refresh baseline p50 0.334 ms, p95 0.985 ms, n=9
+Changed palette refresh optimized p50 0.406 ms, p95 0.553 ms, n=9
+SEARCH 100 records, 48 queries: fuzzy character arrays baseline=2632 optimized=80; scores equal
+Search 100 baseline per query p50 0.353 ms, p95 0.421 ms, n=9
+Search 100 optimized per query p50 0.264 ms, p95 0.299 ms, n=9
+SEARCH 500 records, 48 queries: fuzzy character arrays baseline=13144 optimized=80; scores equal
+Search 500 baseline per query p50 2.033 ms, p95 3.079 ms, n=9
+Search 500 optimized per query p50 1.522 ms, p95 2.076 ms, n=9
+REGISTRY 6000 tracked nodes, remove 3000 interleaved; survivors/order and registry removal equal
+Registry compaction baseline p50 4.372 ms, p95 5.430 ms, n=9
+Registry compaction optimized p50 0.770 ms, p95 1.031 ms, n=9
+PASS exact paired structural invariants; not native Roblox Studio timing

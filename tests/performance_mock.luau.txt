@@ -1,0 +1,180 @@
+-- Paired structural benchmark; generated with exact baseline/current function bodies.
+-- Native Roblox instances, signals, UI layout and GPU are NOT emulated.
+local realTypeof=typeof
+local colorMT={}
+colorMT.__eq=function(a,b)return a.R==b.R and a.G==b.G and a.B==b.B end
+local Color3={}
+function Color3.new(r,g,b)return setmetatable({R=r or 0,G=g or 0,B=b or 0},colorMT)end
+function Color3.fromRGB(r,g,b)return Color3.new(r/255,g/255,b/255)end
+function colorMT.__index(_,key)
+ if key=="Lerp" then return function(a,b,t)return Color3.new(a.R+(b.R-a.R)*t,a.G+(b.G-a.G)*t,a.B+(b.B-a.B)*t)end end
+end
+local function typeof(v)return if getmetatable(v)==colorMT then "Color3" else realTypeof(v) end
+local UDim2={new=function(...)return {...}end,fromScale=function(...)return {...}end,fromOffset=function(...)return {...}end}
+local UDim={new=function(...)return {...}end}
+local Enum={TextXAlignment={Left=1},TextYAlignment={Center=1},TextTruncate={AtEnd=1}}
+local TS={}
+local metrics={writes=0,attached=0}
+local Instance={}
+function Instance.new(class)
+ local props={}
+ local obj={}
+ local mt={}
+ mt.__index=function(_,key)
+  if key=="IsA" then return function(_,wanted)return wanted=="GuiObject" or wanted==class end end
+  return props[key]
+ end
+ mt.__newindex=function(_,key,value)
+  if key~="Parent" then
+   metrics.writes+=1
+   if props.Parent then metrics.attached+=1 end
+  end
+  props[key]=value
+ end
+ return setmetatable(obj,mt)
+end
+local baselineContext=(function()
+__BASELINE_CONTEXT__
+return context
+end)()
+local optimizedContext=(function()
+__OPTIMIZED_CONTEXT__
+return context
+end)()
+local baselineSearch=(function()
+__BASELINE_SEARCH__
+return {split=splitWords,score=recordScore,count=function()return charAllocend end}
+end)()
+local optimizedSearch=(function()
+__OPTIMIZED_SEARCH__
+return {split=splitWords,score=recordScore,count=function()return charAllocend end}
+end)()
+local baselineRegistry=(function()
+__BASELINE_REGISTRY__
+end)()
+local optimizedRegistry=(function()
+__OPTIMIZED_REGISTRY__
+end)()
+local function formatStats(label,times)
+ table.sort(times)
+ print(string.format("%s p50 %.3f ms, p95 %.3f ms, n=%d",label,times[math.ceil(#times*.5)]*1000,times[math.ceil(#times*.95)]*1000,#times))
+end
+local function reset()metrics.writes=0;metrics.attached=0 end
+local function theme(alt)
+ local rgb=Color3.fromRGB
+ return {StatBackground=if alt then rgb(33,34,38) else rgb(19,19,22),ContentColor=rgb(245,245,247),NeutralButton=if alt then rgb(46,48,53) else rgb(39,39,43),
+  ElementStroke=rgb(64,64,70),AccentColor=rgb(26,170,130),NeutralButtonHover=rgb(62,62,66),SurfaceStroke=rgb(100,100,105),
+  Font=if alt then "FaceB" else "FaceA",TitleFont=if alt then "TitleB" else "TitleA"}
+end
+local function chartTrial(context)
+ local win={theme=theme(false),settings={reducedMotion=true}}
+ local ctx=context(win,{}, {}, {})
+ local parent={}
+ local sample={}
+ reset()
+ local start=os.clock()
+ for i=1,1000 do
+  local obj
+  if i<=800 then obj=ctx:frame(parent,{Position=UDim2.fromOffset(i%40,i%29),Size=UDim2.fromOffset(3,12)},"Chart1")
+  elseif i<=950 then obj=ctx:text(parent,"Axis "..i,{TextSize=11},"Muted")
+  else obj=ctx:button(parent,"7D",{TextSize=11},"Secondary")end
+  sample[i]=obj
+ end
+ local construct=os.clock()-start
+ local attached=metrics.attached
+ reset()
+ start=os.clock()
+ for _=1,8 do ctx:refresh(win.theme)end
+ local same=(os.clock()-start)/8;local sameWrites=metrics.writes
+ reset();local changedTheme=theme(true);win.theme=changedTheme
+ start=os.clock();ctx:refresh(changedTheme);local changed=os.clock()-start;local changedWrites=metrics.writes
+ assert(sample[1].BackgroundColor3==ctx.tokens.Chart1 and sample[801].TextColor3==ctx.tokens.Muted and sample[801].FontFace=="FaceB")
+ ctx:dispose()
+ return construct,same,changed,attached,sameWrites,changedWrites
+end
+local function charts()
+ local b={c={},s={},t={}};local o={c={},s={},t={}};local countB,countO
+ for i=1,12 do
+  local function run(ctx,out)
+   local c,s,t,a,w,k=chartTrial(ctx);if i>3 then out.c[#out.c+1]=c;out.s[#out.s+1]=s;out.t[#out.t+1]=t end
+   return {a,w,k}
+  end
+  if i%2==1 then countB=run(baselineContext,b);countO=run(optimizedContext,o)else countO=run(optimizedContext,o);countB=run(baselineContext,b)end
+ end
+ assert(countB[1]>0 and countO[1]==0,"detached construction must avoid attached-property writes")
+ assert(countB[2]>0 and countO[2]==0,"unchanged palette must avoid writes")
+ assert(countO[3]<=countB[3])
+ print(string.format("CHART 1000 objects: attached writes baseline=%d optimized=%d; 8 unchanged refreshes writes baseline=%d optimized=%d; changed refresh writes baseline=%d optimized=%d",countB[1],countO[1],countB[2],countO[2],countB[3],countO[3]))
+ formatStats("Chart construction baseline",b.c);formatStats("Chart construction optimized",o.c)
+ formatStats("Same palette refresh baseline",b.s);formatStats("Same palette refresh optimized",o.s)
+ formatStats("Changed palette refresh baseline",b.t);formatStats("Changed palette refresh optimized",o.t)
+end
+local queries={"auto advance","automatically advances","qulity","view angle","workflow status","preview mode","chart type","no match","local sample","high quality","fuzzy selction","X.Y"}
+local function records(n)
+ local list={}
+ local names={"Auto Advance","Preview quality","View angle","Workflow monitor","Chart type","Selection","Preview mode"}
+ for i=1,n do
+  local label=names[(i-1)%#names+1].." "..i
+  list[i]={label=label,labelLower=string.lower(label),
+   fields={string.lower(label),"automatically advances preview preference","local sample display controls","workflow status","high quality"}}
+ end
+ return list
+end
+local function searchRun()
+ for _,n in ipairs({100,500}) do
+  local data=records(n)
+  for _,q in ipairs(queries)do
+   local b,o=baselineSearch.split(q),optimizedSearch.split(q)
+   for _,r in ipairs(data)do assert(baselineSearch.score(r,b)==optimizedSearch.score(r,o),"ranking differs: "..q)end
+  end
+  local bt,ot={},{};local bc,oc
+  local function run(api,arr,i)
+   local before=api.count();local start=os.clock();local hits=0
+   for _=1,4 do
+    for _,query in ipairs(queries)do
+     local split=api.split(query)
+     for _,record in ipairs(data)do if api.score(record,split) then hits+=1 end end
+    end
+   end
+   local ms=(os.clock()-start)/(4*#queries)
+   if i>3 then arr[#arr+1]=ms end
+   return api.count()-before,hits
+  end
+  for i=1,12 do
+   local bh,oh
+   if i%2==1 then bc,bh=run(baselineSearch,bt,i);oc,oh=run(optimizedSearch,ot,i)
+   else oc,oh=run(optimizedSearch,ot,i);bc,bh=run(baselineSearch,bt,i)end
+   assert(bh==oh)
+  end
+  print(string.format("SEARCH %d records, 48 queries: fuzzy character arrays baseline=%d optimized=%d; scores equal",n,bc,oc))
+  formatStats("Search "..n.." baseline per query",bt);formatStats("Search "..n.." optimized per query",ot)
+ end
+end
+local function registryTrial(methods)
+ local root={};local descendants={}
+ local instances,themeProps,localeProps={},{},{}
+ function root:GetDescendants()return descendants end
+ function root:Destroy()self.dead=true end
+ for i=1,6000 do
+  local obj={id=i};instances[i]=obj;themeProps[obj]=true;localeProps[obj]=true
+  if i%2==0 then descendants[#descendants+1]=obj end
+ end
+ local w=setmetatable({instances=instances,themeProperties=themeProps,localeProperties=localeProps},{__index=methods})
+ local start=os.clock();w:DestroySubtree(root);local t=os.clock()-start
+ assert(root.dead and #instances==3000)
+ for i,obj in ipairs(instances)do assert(obj.id==i*2-1 and themeProps[obj] and localeProps[obj])end
+ for _,obj in ipairs(descendants)do assert(not themeProps[obj] and not localeProps[obj])end
+ return t
+end
+local function registry()
+ local b,o={},{}
+ for i=1,12 do
+  local x,y
+  if i%2==1 then x=registryTrial(baselineRegistry);y=registryTrial(optimizedRegistry)else y=registryTrial(optimizedRegistry);x=registryTrial(baselineRegistry)end
+  if i>3 then b[#b+1]=x;o[#o+1]=y end
+ end
+ print("REGISTRY 6000 tracked nodes, remove 3000 interleaved; survivors/order and registry removal equal")
+ formatStats("Registry compaction baseline",b);formatStats("Registry compaction optimized",o)
+end
+charts();searchRun();registry()
+print("PASS exact paired structural invariants; not native Roblox Studio timing")

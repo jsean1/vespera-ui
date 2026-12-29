@@ -1,0 +1,18 @@
+# Local generated places and build products
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.zip
+build/
+dist/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+*.pem
+*.key
+__pycache__/

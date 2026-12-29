@@ -1,0 +1,20 @@
+name: Luau compile and structural chart checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned official Luau compiler and verify checksum
+        run: |
+          curl --fail --location --silent --show-error https://github.com/luau-lang/luau/releases/download/0.751/luau-ubuntu.zip -o luau.zip
+          echo '5078ded062b0fbc9a9250974b4bcaa6cd10886c24ca4cefa75ef6ab6bd4af1e9  luau.zip' | sha256sum -c -
+          mkdir -p /tmp/vespera-luau
+          unzip -q luau.zip -d /tmp/vespera-luau
+          chmod +x /tmp/vespera-luau/luau{,-compile}
+      - name: Compile and run chart structural smoke
+        run: python scripts/check.py /tmp/vespera-luau

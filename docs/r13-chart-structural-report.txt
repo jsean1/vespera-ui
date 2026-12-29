@@ -1,0 +1,6 @@
+PASS 200000 interior curve checks across 2,000 randomized intervals (endpoints, monotonicity and bounds)
+PASS 94 opaque gradient columns: color endpoints match Surface, adjacent columns overlap by at most .21px
+AreaChart 48 samples: 306 mock allocations in 1.062 ms (Lua CPU, not Roblox)
+PASS 12 native chart constructors (table, empty, nonpositive, numeric updates), including nested heatmap, comparative series, bid/ask, timeframe and OHLCV; 2982 mock instances allocated in total
+
+Official Luau CLI structural mock; not native Studio rendering or engine benchmark.

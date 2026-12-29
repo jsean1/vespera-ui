@@ -1,0 +1,42 @@
+{
+  "name": "Vespera UI Studio",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "VesperaUI": {
+        "$path": "packages/vespera-ui/src"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "VesperaShowcase": {
+          "$path": "examples/studio/Showcase.client.luau"
+        }
+      }
+    },
+    "Workspace": {
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Color": [
+            0.25,
+            0.25,
+            0.29
+          ],
+          "Locked": true,
+          "Position": [
+            0,
+            -10,
+            0
+          ],
+          "Size": [
+            512,
+            20,
+            512
+          ]
+        }
+      }
+    }
+  }
+}

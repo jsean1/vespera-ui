@@ -1,0 +1,725 @@
+{
+  "project": "Vespera UI",
+  "version": "0.1.0",
+  "upstream": "https://github.com/SiriusSoftwareLtd/rayfield-gen2",
+  "tag": "1.3.2",
+  "commit": "9cfdd0aaf10bc0389a3d67a567cde7a14f2a0b70",
+  "license": "MPL-2.0, with separate MIT Ethereal chart source/notice",
+  "r13StudioSha256": "98054b59fdc6f327ab030bc00d6d0d6160c83a6650569d022e21b1d2d564637f",
+  "files": [
+    {
+      "path": "examples/studio/QuickStart.client.luau",
+      "originalGitBlob": null,
+      "currentGitBlob": "e3d102adf8b1d95e2def958cfc22241531e60874",
+      "sha256": "d89163b6cf697259bbdf59efd21ee3cc8f36ac63f012213b92dfaad1ce91f8b2",
+      "adaptation": "Original Vespera native Studio quick-start example; local mock only."
+    },
+    {
+      "path": "examples/studio/Showcase.client.luau",
+      "originalGitBlob": "f4a27308ae9e6ea70eff175ef13a3fb37b6c5211",
+      "currentGitBlob": "0e6be3f2fc00c441e910cad655129360c1138f2b",
+      "sha256": "28cd2766d459db9268505905e18d7d1314fc50fd06efdb790822571f430c9bb7",
+      "adaptation": "Official sample: native top pills via sidebarLayout=false, title Example / Rayfield Gen2, developer examples opt-in (no Audio/Locked/Developer by default), Preview badge removed; same official remaining tabs/controls. FOV logs mock value and clipboard copy explanation is local-only. Preserve reference top tabs, existing controls and local mock actions; upgrade Stats with native progress milestone, result text and reset, no new background loops. R3: Add local reusable Workflow infographic tab; preserve Stats/Round simulation and existing official examples. R4: Add separate native multi-select demo for local display options. Existing Stats unchanged. R5: Explicit local mock profile details and generic activity controls; unchanged original Stats and other native controls. R6: Add native graph demo and link stage changes to graph status/progress; finite local activity mock with animated progress, sample caller rate and completion. Original Stats untouched. R7: Static workflow overview demo (grid/pan/zoom/drag/control/selection flags off), 12 explicit fictional profile sample rows. No local progress or Stats modifications. R8: Replace the local Workflow demo infographic with the independent compact five-stage generic presentation (Ready/Plan/Build/Review/Done), preserving original graph and mapping five checkpoints to its four existing nodes. No game behavior. R10: Opt-in Info/Search icon on inert Auto Sprint sample and responsive left/right local controls/infographic demo; Stats and local stage sequence unchanged. R11: targeted dropdown regression, reveal/inline info/profile positioning or optional native art compatibility as applicable; see R11_TEST_PLAN.md. R12: targeted outline/slider/avatar/collapsed geometry or local demo enhancements; see R12_TEST_PLAN.md. R13: user-approved chart API/demo, monitor reconciliation or free drag/recovery changes as applicable; see R13_TEST_PLAN.md. Vespera 0.1.0: public branding or neutral local showcase/type exports only.",
+      "r13Sha256": "0ddb9062aa27d1c56167e707993a14fe61976209cf6b6b80b1690d02f37c789b"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/action.luau",
+      "originalGitBlob": "54c4d6b6082b4c067b8e8bd756c220ee52345572",
+      "currentGitBlob": "54c4d6b6082b4c067b8e8bd756c220ee52345572",
+      "sha256": "fcdb6268c488eb105cbe375a3477b10affd7804dfb8e5d807cc09ebc86938ec5",
+      "adaptation": null,
+      "r13Sha256": "fcdb6268c488eb105cbe375a3477b10affd7804dfb8e5d807cc09ebc86938ec5"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/activity.luau",
+      "originalGitBlob": null,
+      "currentGitBlob": "062a87636dfc65c16c23e6aac8f5380c900841f9",
+      "sha256": "7f952b96321508ac680c311e80ceb73375dcba015bfeeed52f815b75bf92cf1f",
+      "adaptation": "R5: New native optional generic top-screen local activity pill; caller-controlled title/status/icon/progress, expand/update/dismiss, motion and original toast avoidance. No polling/network. R6: Persistent native Toast-style gradient, stroke, glow, typography, 24px icon/actions; .6/.4/.3 Exponential Out matching native motion, compact default, animated slim progress and optional caller rate, draggable top center/right, explicit Complete terminal and timed dismissal. R7: Compact-only 30px icon, aligned 24px native action controls, higher content row, spacing for optional rate and 4px inset progress track. Expanded dimensions/typography/animation/progress/completion unchanged. R9: Remove compact/minimized Activity state and its native minimize control; always use approved expanded card 352\u00d749/70, keep close/icon/fonts/gradient/progress/rate/drag/completion/animation. Legacy Expanded prop harmlessly ignored, including monitor callers. Text/drag use space freed by removed button. Main Rayfield window minimize/restore and original Toast/Notify unchanged. R10: Bounded developer Width/Height and SetSize/SetWidth/SetHeight/GetSize; requested dimensions retained across viewport resize, approved expanded-only default exact. R11: targeted dropdown regression, reveal/inline info/profile positioning or optional native art compatibility as applicable; see R11_TEST_PLAN.md. R13: user-approved chart API/demo, monitor reconciliation or free drag/recovery changes as applicable; see R13_TEST_PLAN.md.",
+      "r13Sha256": "7f952b96321508ac680c311e80ceb73375dcba015bfeeed52f815b75bf92cf1f"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/button.luau",
+      "originalGitBlob": "1789d85a137744229e34f3f35eaebfb3c9e69e5c",
+      "currentGitBlob": "1789d85a137744229e34f3f35eaebfb3c9e69e5c",
+      "sha256": "baa7a9b8c7691314f61309ab90e4af434cb27b70cac7c92c6730a7b056168df1",
+      "adaptation": null,
+      "r13Sha256": "baa7a9b8c7691314f61309ab90e4af434cb27b70cac7c92c6730a7b056168df1"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/charts.luau",
+      "originalGitBlob": null,
+      "currentGitBlob": "352e3c517b1bbbee654aea1028eec36ed13b4684",
+      "sha256": "14a253f8235ebee2d051eb3c5d77919683b473c0d683a090c8e17f4c39991995",
+      "adaptation": "R13 native chart adapter; source V15 renderer plus bounded local integration. Vespera 0.1.0 measured structural optimization/lifecycle cleanup; see docs/PERFORMANCE.md.",
+      "r13Sha256": "329faf9bfeab4fc02fb9acd9838d5057f53a491bad75a3413cff86dc3b48b5ac"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/chrome.luau",
+      "originalGitBlob": "ea1ac6489adf818a5408d528d21bde6373018d81",
+      "currentGitBlob": "2ae3402b45f221a062d648cdc649f36938f9ee17",
+      "sha256": "3a68e2d3e4661dcdc44e24217eb5a4ab540b5271b507305a660ec97f53adba1a",
+      "adaptation": " R12: targeted outline/slider/avatar/collapsed geometry or local demo enhancements; see R12_TEST_PLAN.md. Vespera 0.1.0 measured structural optimization/lifecycle cleanup; see docs/PERFORMANCE.md.",
+      "r13Sha256": "cff84d8d763253c587d0d652b880df2a2452ef653d263aba8e306c8cc29a8318"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/colorpicker.luau",
+      "originalGitBlob": "e5cfd2fe68d593c5478d98f0c9610a3cc8e2a2f0",
+      "currentGitBlob": "e5cfd2fe68d593c5478d98f0c9610a3cc8e2a2f0",
+      "sha256": "3dd871bea32897f666531ead5bc212a952fe432b7ffd277eda5b04e513c51e49",
+      "adaptation": null,
+      "r13Sha256": "3dd871bea32897f666531ead5bc212a952fe432b7ffd277eda5b04e513c51e49"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/console.luau",
+      "originalGitBlob": "b2a824e10991d8c574b946bba927b0cf0d300a9e",
+      "currentGitBlob": "48ca224d66a3995622f68338c0ffda2876a9d81f",
+      "sha256": "b333a5d5858cfc7b290a6a48ceee6463aaae5d0f188dae78ad232a3e92b5abba",
+      "adaptation": "Retain Console:Copy API but return false without host clipboard.",
+      "r13Sha256": "b333a5d5858cfc7b290a6a48ceee6463aaae5d0f188dae78ad232a3e92b5abba"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/custom.luau",
+      "originalGitBlob": "f8d0846aa7eac9a3728dd9a6020757ecc1baae33",
+      "currentGitBlob": "78f7624766a09f2fa93280b13cb6346d88f2140f",
+      "sha256": "b6ca21e7aef9068bc83ccd65a6d5e8b5b88f3e51cc1448ec9b04bcdea6fa60f4",
+      "adaptation": " R10: Optional bounded requested width/height and sizing APIs for native custom widgets; clamp width to host, preserve default layout, support Group Frame or root ScrollingFrame. R11: targeted dropdown regression, reveal/inline info/profile positioning or optional native art compatibility as applicable; see R11_TEST_PLAN.md.",
+      "r13Sha256": "b6ca21e7aef9068bc83ccd65a6d5e8b5b88f3e51cc1448ec9b04bcdea6fa60f4"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/descriptor.luau",
+      "originalGitBlob": "1ee93c786161600c6dd46b0c8650cf17923d97b0",
+      "currentGitBlob": "1ee93c786161600c6dd46b0c8650cf17923d97b0",
+      "sha256": "1901c3739effb279ff188557275ea9123b765bd1f0dd058c9d81c0741de758f5",
+      "adaptation": null,
+      "r13Sha256": "1901c3739effb279ff188557275ea9123b765bd1f0dd058c9d81c0741de758f5"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/divider.luau",
+      "originalGitBlob": "a7acd7fc0c0028978111c6304b25a2f77d2b35f7",
+      "currentGitBlob": "a7acd7fc0c0028978111c6304b25a2f77d2b35f7",
+      "sha256": "50c0715f036a5102b2431617cafa3d2d2ae463203bcd88a66ea897aa04e5bbc3",
+      "adaptation": null,
+      "r13Sha256": "50c0715f036a5102b2431617cafa3d2d2ae463203bcd88a66ea897aa04e5bbc3"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/drag.luau",
+      "originalGitBlob": "54c75facc31c9d6d60668cdc8acb0b7eee536419",
+      "currentGitBlob": "19cf6b82cf2cea3d558cd3ae3fd79f16be08788b",
+      "sha256": "a86e836a661f4be54bc001a80d6bb6a44a15c0a4e862534f31fdd608343fe8a3",
+      "adaptation": " Final QA: Only nonvisual mutual pointer ownership/start/release guards, original white bar geometry, hover/release animation and smoothing values unchanged. R10: Use centralized safe window center clamp and prevent gesture conflict with modal/graph; preserve native white bar cosmetic and smoothing. R12: explicit edge-drag mode keeps title reachable; restore uses nearest full-window clamp. Vespera 0.1.0 measured structural optimization/lifecycle cleanup; see docs/PERFORMANCE.md.",
+      "r13Sha256": "3cf5370394441126c006a730ddd28e10f4c3e69ddd1b4754e934848dfe804cd7"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/dropdown.luau",
+      "originalGitBlob": "8197bcb152e79870b7f39b11652264bc6c84432a",
+      "currentGitBlob": "f1908483031d34b4e197e88fd6317c7a76878bfb",
+      "sha256": "099509291aa4804980fbfecaabc784abf917962cee292e441d15e529a1ef4dfa",
+      "adaptation": " R11: targeted dropdown regression, reveal/inline info/profile positioning or optional native art compatibility as applicable; see R11_TEST_PLAN.md.",
+      "r13Sha256": "099509291aa4804980fbfecaabc784abf917962cee292e441d15e529a1ef4dfa"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/element.luau",
+      "originalGitBlob": "422d06fdcdc328c9c5ddd2cd852d6a07c12be17c",
+      "currentGitBlob": "8d9e0ac3535e16420813ad06db1d08f27650b792",
+      "sha256": "95d72eb2d3bd134f6a990b547e7586a4b886c9ac38f8e08e3797642694d43124",
+      "adaptation": " R10: Optional SetInfo/searchIcon metadata and SetSearchIcon API, scoped teardown, nested icon refresh; targeted owned slider tween cleanup. R11: targeted dropdown regression, reveal/inline info/profile positioning or optional native art compatibility as applicable; see R11_TEST_PLAN.md. Vespera 0.1.0 measured structural optimization/lifecycle cleanup; see docs/PERFORMANCE.md.",
+      "r13Sha256": "8e88f8f9a73375853638f1706d9906b1f762ab6cdda907b901d259347ce8b11b"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/etherealChartSource.luau",
+      "originalGitBlob": null,
+      "currentGitBlob": "072f80e7e3c3202e0b911d729b9f5db4c7aa8cb2",
+      "sha256": "9319f0243c3703fca61638a860ec63eadcfd1c7ee6d11f158c2f94cdd50373ab",
+      "adaptation": "Original native chart source, only adapter layer cleanup, focused-keyboard and empty/unsupported Series guards; geometry unchanged.",
+      "license": "MIT (user Ethereal V15 chart source, upstream attribution in ETHEREAL_CHART_NOTICE.txt)",
+      "sourceRepo": "https://github.com/jsean1/rblx-ethereal-ui/blob/main/versions/v15/Charts.luau",
+      "sourceDigest": "c05c1f1a01324da8dfd5d09723f1f2d0a92bce1de93dcda449ae1f213349b3ee",
+      "r13Sha256": "9319f0243c3703fca61638a860ec63eadcfd1c7ee6d11f158c2f94cdd50373ab"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/group.luau",
+      "originalGitBlob": "81a6cfd103a0b19cf9d746376fa53fdedaba58bd",
+      "currentGitBlob": "b5b15277e519ccd384370459432946fc622960e0",
+      "sha256": "b47cf813b803e4ef0b59b823f83b6a1ffc949a56b65e2399ef88658ddde98ac3",
+      "adaptation": " R10: Add responsive native CreateColumns and column-only full/custom controls; preserve original Group APIs, native containment and search recursion. R13: user-approved chart API/demo, monitor reconciliation or free drag/recovery changes as applicable; see R13_TEST_PLAN.md.",
+      "r13Sha256": "b47cf813b803e4ef0b59b823f83b6a1ffc949a56b65e2399ef88658ddde98ac3"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/infoTip.luau",
+      "originalGitBlob": null,
+      "currentGitBlob": "2dd4a5eb86372d0643c7e72f19f4dbf18447ce05",
+      "sha256": "a9236ee9ced8b01f40893864bdb5d7b4010b8585e2da7a4d2457c9a46ca20110",
+      "adaptation": "R10: New optional original native info glyph and themed anchored local text popover with hover/pin, bounded layout, scoped close/motion and safe local asset reference. Inspired by user Ethereal V15 InfoTip. R11: targeted dropdown regression, reveal/inline info/profile positioning or optional native art compatibility as applicable; see R11_TEST_PLAN.md. Vespera 0.1.0 measured structural optimization/lifecycle cleanup; see docs/PERFORMANCE.md.",
+      "r13Sha256": "ec809fb067167922d7faebbc52286345954c60623b2c61b4ac9123d0978c793c"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/input.luau",
+      "originalGitBlob": "04a40a669fa58b6a3d6157f78192b9606023440d",
+      "currentGitBlob": "04a40a669fa58b6a3d6157f78192b9606023440d",
+      "sha256": "bd89901bf434d391b0af20a6ca024a7e4662e712610f18cad21f1aab8bd86343",
+      "adaptation": null,
+      "r13Sha256": "bd89901bf434d391b0af20a6ca024a7e4662e712610f18cad21f1aab8bd86343"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/keybind.luau",
+      "originalGitBlob": "c42727501032be69fcc37d4c88a856ddb4008306",
+      "currentGitBlob": "c42727501032be69fcc37d4c88a856ddb4008306",
+      "sha256": "17297319a4e428c29fc808b3a57802e8d640cf120891581aacef6d38c3e30f8b",
+      "adaptation": null,
+      "r13Sha256": "17297319a4e428c29fc808b3a57802e8d640cf120891581aacef6d38c3e30f8b"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/notification.luau",
+      "originalGitBlob": "6785055adaaf92d861cc338b3959ddff07dfed76",
+      "currentGitBlob": "6785055adaaf92d861cc338b3959ddff07dfed76",
+      "sha256": "e8eaf818bc7bce17bbdd348917663bcdd260e7f54ab2aa78c38e6483b4c8a913",
+      "adaptation": null,
+      "r13Sha256": "e8eaf818bc7bce17bbdd348917663bcdd260e7f54ab2aa78c38e6483b4c8a913"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/popup.luau",
+      "originalGitBlob": "acce16ed8ebd87c1f9d5810f49efcf9383c2e762",
+      "currentGitBlob": "acce16ed8ebd87c1f9d5810f49efcf9383c2e762",
+      "sha256": "cde8ea24d7783e9d90f94f9716d92856fb776ee97c7ee780f3c7f6c493d4d6ec",
+      "adaptation": null,
+      "r13Sha256": "cde8ea24d7783e9d90f94f9716d92856fb776ee97c7ee780f3c7f6c493d4d6ec"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/profileResize.luau",
+      "originalGitBlob": null,
+      "currentGitBlob": "2bde26ccd053402d3715027af3a3b7a9c206be75",
+      "sha256": "68ebc72aaf01c8c5b26880193bf802f56f6d91ee4db5b79defc81fefcfdba4c1",
+      "adaptation": "New Studio-native profile chip, responsive account display and bounded pointer resize grip; no executor access. Window-owned instances and connections. R3: Avatar only preceding the original four action icons; anchored local identity popover, native restrained glass border and click/Esc dismissal. Invisible dual lower corner resize hit targets, opposite anchor constraint, event cleanup. Final QA: Measured avatar occupancy includes left/right tags and native action widths; popup clipping for tiny viewport; stale input guard and scoped resize cancellation. R5: Avatar opens centered in-window modal, responsive large native avatar and up to eight caller presentation rows; Esc/outside/close, drag/resize guards. Local identity only. R6: Balanced portrait alignment to middle detail rows, wider column gap, native .6 Exponential Out travel/scale and .4/.3 surface/content fades for modal open/close; immediate lifecycle cancellation. R7: Up to 24 local caller rows with responsive two-column wide layout and scroll, portrait centered at first-column detail midpoint when visible or fixed in visible body when long/scrolling; narrow stack. X-only manual dismissal, invisible grips permit resizing while modal open. Skip hidden pooled-row tween work. Keep R6 native animation and typography. R10: Profile one-column adaptive portrait on right, two-column portrait in identity header right, same native 12px label/value typography, validated contrast-safe caller colors, profile/portrait sizing APIs; centralized safe resize clamp, X-only modal preserved. R11: targeted dropdown regression, reveal/inline info/profile positioning or optional native art compatibility as applicable; see R11_TEST_PLAN.md. R12: targeted outline/slider/avatar/collapsed geometry or local demo enhancements; see R12_TEST_PLAN.md.",
+      "r13Sha256": "68ebc72aaf01c8c5b26880193bf802f56f6d91ee4db5b79defc81fefcfdba4c1"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/progress.luau",
+      "originalGitBlob": "26d788a76db41ac44e01226bf426d4c587a0ffc9",
+      "currentGitBlob": "26d788a76db41ac44e01226bf426d4c587a0ffc9",
+      "sha256": "1d8bb51c2a236cd108ad537f1199919a9f42649d7e99506d9c460e9b4c2bf69c",
+      "adaptation": null,
+      "r13Sha256": "1d8bb51c2a236cd108ad537f1199919a9f42649d7e99506d9c460e9b4c2bf69c"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/scriptSearch.luau",
+      "originalGitBlob": "cfd71f526a05dc02dd296627fcfa4023d48f78c6",
+      "currentGitBlob": "9b663401ea92de68e1f499d9a913daf5b0c14602",
+      "sha256": "07949cd88404ce662ea0e13e9dd8f707cc8decfcac2830c73a8c012a5915d585",
+      "adaptation": "No remote script search or external code loading; official Studio mode already hides it.",
+      "r13Sha256": "07949cd88404ce662ea0e13e9dd8f707cc8decfcac2830c73a8c012a5915d585"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/search.luau",
+      "originalGitBlob": "632723364ce6c898901e231498c3d25762da2a37",
+      "currentGitBlob": "f62780178cfa0ace570d73d2f28f89a879c39f18",
+      "sha256": "0837e1204991670d082031d48f7b371c1acd22a4392be5869de972b45991175b",
+      "adaptation": " Always-visible compact native header Quick search when space allows; bounded grouped result pool, fuzzy/token matching, click navigates/expands/focuses without activating callbacks or reparenting. Narrow layout uses existing search icon. R2: add two missing property separators, confirmed by official Luau compiler. R3: Right-anchored adaptive Quick Search trigger; independent screen modal 420\u00d7365, same metadata-only results and no reparenting. Click/Esc/backdrop dismissal, native theme fonts, no fixed shortcut. Final QA: Clear modal focus and backdrop on unload, exclude explicitly hidden custom elements and guard stale scroll target. R4: Remove redundant header trigger, keep original action icon. Main-relative clamped command palette, themed input contrast, scoped focus and grouped navigation; optional keybind retained. Final independent review: Ethereal-style separate name, breadcrumb and navigation arrow; 12px card; dismissal outside main. R5: Keyboard result selection Up/Down and Enter in focused search; native grouped row focus, no underlying action invocation; generation-safe shrink/scale and backdrop fade to original action icon; cleanup on hide/minimise/resize/unload/reduced motion. R7: Search action/shortcut does not dismiss profile while the profile modal is open; preserve X-only manual dismissal. R10: Optional validated native pooled result icons, info text and column breadcrumb metadata; subtle glass inner rim/top sheen, smoother native open and close-to-icon generation-scoped transitions, reduced motion/visibility cleanup. Existing navigation intact. R11: targeted dropdown regression, reveal/inline info/profile positioning or optional native art compatibility as applicable; see R11_TEST_PLAN.md. Vespera 0.1.0 measured structural optimization/lifecycle cleanup; see docs/PERFORMANCE.md.",
+      "r13Sha256": "c5fef56bac0b74699878d83420d94c9e2a2af878a7cb0cfa11cf417aa153d80f"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/section.luau",
+      "originalGitBlob": "af0f87e2f15e3b31916a57deacb1bd0b3aebab43",
+      "currentGitBlob": "af0f87e2f15e3b31916a57deacb1bd0b3aebab43",
+      "sha256": "ec7c9f79dd7f67ded6aefa1685677e21e0b0a85a80adc046b24e809c096dd0ab",
+      "adaptation": null,
+      "r13Sha256": "ec7c9f79dd7f67ded6aefa1685677e21e0b0a85a80adc046b24e809c096dd0ab"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/sidebar.luau",
+      "originalGitBlob": "548b81c272c5be49ef10307257a856b5fc5926ae",
+      "currentGitBlob": "548b81c272c5be49ef10307257a856b5fc5926ae",
+      "sha256": "a6acaf24e922c7932a4e07bd8359c94446f3b096e3c7b43f38dc983351302d8a",
+      "adaptation": null,
+      "r13Sha256": "a6acaf24e922c7932a4e07bd8359c94446f3b096e3c7b43f38dc983351302d8a"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/slider.luau",
+      "originalGitBlob": "7fb2e295a6d5d52c7af337e7579aa6c36c9bcc08",
+      "currentGitBlob": "18057a9be40812bc8809778415c3229919571c13",
+      "sha256": "99677d368f1812304282afe4197a4c29915d880f1cc961174bc802f26f030f48",
+      "adaptation": " R10: Targeted horizontal thumb containment/inverse pointer travel, independent fill/position tweens and resize guard; native range/inc, label, fill style and vertical pill/glow unchanged. R12: targeted outline/slider/avatar/collapsed geometry or local demo enhancements; see R12_TEST_PLAN.md.",
+      "r13Sha256": "99677d368f1812304282afe4197a4c29915d880f1cc961174bc802f26f030f48"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/stageProgress.luau",
+      "originalGitBlob": null,
+      "currentGitBlob": "10d53f3260f58ca5cd86d14688e4f4f6b35f06b5",
+      "sha256": "954c193865b8921e7299c5299df4df30502ad89a933854fdab4bafa8a75a9fa8",
+      "adaptation": "R8: New original native 138px stage card inspired by user-provided paused visual reference, caller-defined stages/icons/status/progress, single continuous connector, finite state-driven animations, bounded responsive geometry and scoped cleanup; compact demo wrapper retains local monitor semantics. R10: Developer width/height/SetSize API and vertical reflow, root-tab resolution for nested columns; prior compact card default, state, finite animations and monitor unchanged. R11: targeted dropdown regression, reveal/inline info/profile positioning or optional native art compatibility as applicable; see R11_TEST_PLAN.md. R12: targeted outline/slider/avatar/collapsed geometry or local demo enhancements; see R12_TEST_PLAN.md. R13: user-approved chart API/demo, monitor reconciliation or free drag/recovery changes as applicable; see R13_TEST_PLAN.md.",
+      "r13Sha256": "954c193865b8921e7299c5299df4df30502ad89a933854fdab4bafa8a75a9fa8"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/stat.luau",
+      "originalGitBlob": "f9c4068112523abcf1c0fc07b526f2600352babd",
+      "currentGitBlob": "f9c4068112523abcf1c0fc07b526f2600352babd",
+      "sha256": "1045df66ec959f17e71f0ef01d8d00bac7e0deeb989fa424b469488048137bec",
+      "adaptation": null,
+      "r13Sha256": "1045df66ec959f17e71f0ef01d8d00bac7e0deeb989fa424b469488048137bec"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/tab.luau",
+      "originalGitBlob": "1a7f763a9ebeb8491d26512beee898b996b31b50",
+      "currentGitBlob": "231e11f1a66cd85ad3906bfb586144b0305152c8",
+      "sha256": "a3a86bc13046bc2fdbabd74a834e66fbc9079797b2443314c3d90d5f713e3878",
+      "adaptation": " R3: After existing tab selection, scroll selected pill into view; original selection animation unchanged. R10: Add native CreateColumns and close optional info popover on tab change; original tab transition preserved. R13: user-approved chart API/demo, monitor reconciliation or free drag/recovery changes as applicable; see R13_TEST_PLAN.md.",
+      "r13Sha256": "a3a86bc13046bc2fdbabd74a834e66fbc9079797b2443314c3d90d5f713e3878"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/tabSection.luau",
+      "originalGitBlob": "37345836e7e243fd15aa06fcb3cf29144387e884",
+      "currentGitBlob": "37345836e7e243fd15aa06fcb3cf29144387e884",
+      "sha256": "96ddc484a244c5e2de82cc780575395bcad8d2e98596946aa7fa5d33eb077fa6",
+      "adaptation": null,
+      "r13Sha256": "96ddc484a244c5e2de82cc780575395bcad8d2e98596946aa7fa5d33eb077fa6"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/tabSelector.luau",
+      "originalGitBlob": "672615a36252c3759145f7efa95f4f763911d67c",
+      "currentGitBlob": "672615a36252c3759145f7efa95f4f763911d67c",
+      "sha256": "3fcd2cdda3aff63408b3ded607c2cf4306913e5e48bb9f9a484b6b75e5414312",
+      "adaptation": null,
+      "r13Sha256": "3fcd2cdda3aff63408b3ded607c2cf4306913e5e48bb9f9a484b6b75e5414312"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/tag.luau",
+      "originalGitBlob": "8e46e5d9b3b1843f74439c873ce490775a3fbbfa",
+      "currentGitBlob": "8e46e5d9b3b1843f74439c873ce490775a3fbbfa",
+      "sha256": "3f1011ea59b8a3c025a5373f9fd32decee91cf37f8a8cbb6550ff57c64292ee1",
+      "adaptation": null,
+      "r13Sha256": "3f1011ea59b8a3c025a5373f9fd32decee91cf37f8a8cbb6550ff57c64292ee1"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/text.luau",
+      "originalGitBlob": "c806437a7819918014d057776eb00769eb5abbd9",
+      "currentGitBlob": "c806437a7819918014d057776eb00769eb5abbd9",
+      "sha256": "92b74f16bf3d48b534d001e2bc9b136e3a993087b189dd01a178c2a1f73ec043",
+      "adaptation": null,
+      "r13Sha256": "92b74f16bf3d48b534d001e2bc9b136e3a993087b189dd01a178c2a1f73ec043"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/toast.luau",
+      "originalGitBlob": "f2d572eaca57811d87a8c6fdecaefffde69b7870",
+      "currentGitBlob": "f2d572eaca57811d87a8c6fdecaefffde69b7870",
+      "sha256": "344a934da33bcbd8799229350430a3cd8b4374b240ce95a4047d4919899629c8",
+      "adaptation": null,
+      "r13Sha256": "344a934da33bcbd8799229350430a3cd8b4374b240ce95a4047d4919899629c8"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/toggle.luau",
+      "originalGitBlob": "e6d1a4f15747334242fa7e4284490ab75f1b1c1f",
+      "currentGitBlob": "2081e154f4ca727f87042e3ac4e4cb004659c30f",
+      "sha256": "0cb7e5e5072e1b8766c23d6cf3bf6f54c32eecfdc9838487602ec71005c788f5",
+      "adaptation": " R12: targeted outline/slider/avatar/collapsed geometry or local demo enhancements; see R12_TEST_PLAN.md.",
+      "r13Sha256": "0cb7e5e5072e1b8766c23d6cf3bf6f54c32eecfdc9838487602ec71005c788f5"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/window.luau",
+      "originalGitBlob": "12975486852ab2921339931a5ed86f630ada0fb0",
+      "currentGitBlob": "205644a783eff5ad0ed50d61a2b5e8c91a57501a",
+      "sha256": "fbbd4e50bb3c6b9daf53082463425e48a450bef5993130bc281a87c95a11ac1c",
+      "adaptation": "Neutralize telemetry startup only; visual implementation stays unchanged. Minimal integration hooks for grouped search, profile and manual sizing; protected window animation bodies, drag module, controls untouched. R3: Manual top-tab canvas/overflow and selected pill reveal; profile and compact search title geometry integration; optional native Quick Search KeyBind default None; mutual topbar/resize guard; cleanup. Final QA: Remove any fixed shortcut wording, ignore invisible trigger in drag hit test, coordinate nonvisual drag/resize ownership. R4: Inset horizontal tabs/scrollbar, native header tags without extra search control, guard drag under modal, stop workflow motion on reduced-motion change. R5: Public profile detail and generic local activity APIs; only new overlay placement follows existing collapsed and top-toast slots; original native toast/restore positions untouched; cleanup/motion hooks. R6: Reduced-motion profile/activity cleanup and explicit immediate teardown when replacing activity/unloading; original toast/restore positions unchanged. R8: Add only per-instance stage-progress reduced-motion hook alongside original workflow motion; all previously approved native controls and motion retained. R10: Profile size APIs, central safe title/drag bounds, guarded empty middle drag and gesture ownership, nested keybind conflict scan, Info/search lifecycle/reduced-motion integration; native original notification/toast unaffected. R11: targeted dropdown regression, reveal/inline info/profile positioning or optional native art compatibility as applicable; see R11_TEST_PLAN.md. R12: targeted outline/slider/avatar/collapsed geometry or local demo enhancements; see R12_TEST_PLAN.md. R13: user-approved chart API/demo, monitor reconciliation or free drag/recovery changes as applicable; see R13_TEST_PLAN.md. Vespera 0.1.0: public branding or neutral local showcase/type exports only. Vespera 0.1.0 measured structural optimization/lifecycle cleanup; see docs/PERFORMANCE.md.",
+      "r13Sha256": "2673715cc1d6d7db3df46e61e86d8d56d7562e805e23f4b524569cfa284877fc"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/workflow.luau",
+      "originalGitBlob": null,
+      "currentGitBlob": "d0bdd2ebd4a01894f515743669b7191b3478e6ef",
+      "sha256": "fd478c05e2ec5ba92b222e23c41466b73cda4c8eef64f121ab6b7f84ef183d13",
+      "adaptation": "Original reusable native mock workflow/KPI infographic using theme fonts; lazy native images with fallback glyphs, no gameplay or external work. Final QA: Exact reset restores initial Ready status; responsive labels stay inside card; reusable handle exposes colon methods. R4: Theme contrast-safe semantic card and node colors; active ring, fictional pace slider/meter, scoped stage tween and cleanup, reduced-motion support. Final independent review: Guard native layout fallback and stop active ring/stage tween when offscreen. Avoid tween restarts during unchanged scroll. R5: Configurable green connector gradients, scoped fill and node-pop tween, optional outline and caller detail, optional local workflow monitor with Top/Bottom-right/Off and owned notification cleanup. R6: Local onStageChanged callback for graph demo; monitor-owned activity teardown remains immediate. R10: Optional bounded legacy workflow size methods and nested column root tab resolution; previous local progress logic/visual defaults preserved. R11: targeted dropdown regression, reveal/inline info/profile positioning or optional native art compatibility as applicable; see R11_TEST_PLAN.md. R12: targeted outline/slider/avatar/collapsed geometry or local demo enhancements; see R12_TEST_PLAN.md. R13: user-approved chart API/demo, monitor reconciliation or free drag/recovery changes as applicable; see R13_TEST_PLAN.md.",
+      "r13Sha256": "fd478c05e2ec5ba92b222e23c41466b73cda4c8eef64f121ab6b7f84ef183d13"
+    },
+    {
+      "path": "packages/vespera-ui/src/components/workflowGraph.luau",
+      "originalGitBlob": null,
+      "currentGitBlob": "2af7cff7c3a5399692cdabc52ad93be22cbf86ba",
+      "sha256": "e84b5fd06a94dc62edfd29420b79e2567d3de60305689b39175c357364c5b38d",
+      "adaptation": "R6: Independently implemented native graph canvas inspired by React Flow component/data/viewport patterns; no React source imported. Bounded validated nodes and edges, native segmented B\u00e9zier paths and progress, draggable/selectable nodes, pan/zoom/fit, optional edge labels, event lifecycle, local edit state. R7: Static default (grid, pan, wheel zoom, node drag, controls, selection all explicitly opt-in); no dotted grid instances or active capture in static view. Public graph methods, data/stage progress and fit-on-resize unchanged. R10: Developer width/height/SetSize and nested native column host compatibility; static default, graph state and rendering retained. R11: targeted dropdown regression, reveal/inline info/profile positioning or optional native art compatibility as applicable; see R11_TEST_PLAN.md. R12: targeted outline/slider/avatar/collapsed geometry or local demo enhancements; see R12_TEST_PLAN.md.",
+      "r13Sha256": "e84b5fd06a94dc62edfd29420b79e2567d3de60305689b39175c357364c5b38d"
+    },
+    {
+      "path": "packages/vespera-ui/src/init.luau",
+      "originalGitBlob": "1288b416cea2cb01dd7c63b9e83759530b83a3a5",
+      "currentGitBlob": "22231ab9cea76a4919eb99e16d73629c9ed8ff04",
+      "sha256": "d201d231594894ed56720ceeb85731411e40da64c5533044f01ea161f1749ed1",
+      "adaptation": " Vespera 0.1.0: public branding or neutral local showcase/type exports only.",
+      "r13Sha256": "ddcbe3938ccc137c91de5588b0fcde12942ecb5954345c8724b01731d8a56c52"
+    },
+    {
+      "path": "packages/vespera-ui/src/themes/amethyst.luau",
+      "originalGitBlob": "57e22e7f83b4f1846b575a63cc3887279dbe8760",
+      "currentGitBlob": "57e22e7f83b4f1846b575a63cc3887279dbe8760",
+      "sha256": "41becbdcee217bf35b68051bc1c9a9fb81c3cba2677e358f559bd3d1f9e055ad",
+      "adaptation": null,
+      "r13Sha256": "41becbdcee217bf35b68051bc1c9a9fb81c3cba2677e358f559bd3d1f9e055ad"
+    },
+    {
+      "path": "packages/vespera-ui/src/themes/cobalt.luau",
+      "originalGitBlob": "303a34b88fce8c21461b0260933c3d0f5034e576",
+      "currentGitBlob": "303a34b88fce8c21461b0260933c3d0f5034e576",
+      "sha256": "61f7c7a68170db57f5a9f46bbdc30ac75da2b0817264be256afd5b26f5a9fbe0",
+      "adaptation": null,
+      "r13Sha256": "61f7c7a68170db57f5a9f46bbdc30ac75da2b0817264be256afd5b26f5a9fbe0"
+    },
+    {
+      "path": "packages/vespera-ui/src/themes/default.luau",
+      "originalGitBlob": "bc31b90633df41cf1636a306d1662961fb01ea82",
+      "currentGitBlob": "bc31b90633df41cf1636a306d1662961fb01ea82",
+      "sha256": "b4ec8c0bc0455eb7bd6dd7ce17be26a7bf04bd6893f5e9fe3b0ec10105a238d0",
+      "adaptation": null,
+      "r13Sha256": "b4ec8c0bc0455eb7bd6dd7ce17be26a7bf04bd6893f5e9fe3b0ec10105a238d0"
+    },
+    {
+      "path": "packages/vespera-ui/src/themes/ember.luau",
+      "originalGitBlob": "e6226d7581030f63a9e5ab0a1258b2c52b7aa79b",
+      "currentGitBlob": "e6226d7581030f63a9e5ab0a1258b2c52b7aa79b",
+      "sha256": "c2a967b327ca644a47453c08a2c4d789cbe5db5afc763befd35f8e2d67b8109f",
+      "adaptation": null,
+      "r13Sha256": "c2a967b327ca644a47453c08a2c4d789cbe5db5afc763befd35f8e2d67b8109f"
+    },
+    {
+      "path": "packages/vespera-ui/src/themes/frost.luau",
+      "originalGitBlob": "88876e7b9d38310136eef5008a73b1f36925eed8",
+      "currentGitBlob": "88876e7b9d38310136eef5008a73b1f36925eed8",
+      "sha256": "6d9435f8097df079f9a1825c2de667dda12f890543a13aade3159a32f9a8c65e",
+      "adaptation": null,
+      "r13Sha256": "6d9435f8097df079f9a1825c2de667dda12f890543a13aade3159a32f9a8c65e"
+    },
+    {
+      "path": "packages/vespera-ui/src/themes/rose.luau",
+      "originalGitBlob": "44314f60d3962eacbec264a3088268ee4cbf1975",
+      "currentGitBlob": "44314f60d3962eacbec264a3088268ee4cbf1975",
+      "sha256": "fd45022c1f92b2cfc6ad5c2b319ab10abbc8be048da644be8c9649c74b77476f",
+      "adaptation": null,
+      "r13Sha256": "fd45022c1f92b2cfc6ad5c2b319ab10abbc8be048da644be8c9649c74b77476f"
+    },
+    {
+      "path": "packages/vespera-ui/src/types.luau",
+      "originalGitBlob": "6dcdc54fde65dffa6320e93d295557964c33c789",
+      "currentGitBlob": "f7c3ed4c5b0f77c2653281de9c62e4f3cc1afa6c",
+      "sha256": "71cb857b4e18e5f2882e15b0c5a63c20eca1cbd03b29caa01b403aa33a63ff75",
+      "adaptation": " Add only type signature for optional native bounded manual sizing. R5: Public profile detail and activity handle/prop types. R6: Activity explicit completion, caller image/rate/position/delay and animated dismissal type signatures. R10: Add bounded developer sizing declarations, ProfileDetail colors, native Columns and Info/Search icon metadata APIs. R11: targeted dropdown regression, reveal/inline info/profile positioning or optional native art compatibility as applicable; see R11_TEST_PLAN.md. R12: targeted outline/slider/avatar/collapsed geometry or local demo enhancements; see R12_TEST_PLAN.md. R13: user-approved chart API/demo, monitor reconciliation or free drag/recovery changes as applicable; see R13_TEST_PLAN.md.",
+      "r13Sha256": "71cb857b4e18e5f2882e15b0c5a63c20eca1cbd03b29caa01b403aa33a63ff75"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/HapticEngine.luau",
+      "originalGitBlob": "9c0be183d68346faf009ddf478e56cec3693d76f",
+      "currentGitBlob": "9c0be183d68346faf009ddf478e56cec3693d76f",
+      "sha256": "d69e2c3f21f191bb1f3c3ac9ee2743d7650201dff2c7b9b8101d3dec08157fad",
+      "adaptation": null,
+      "r13Sha256": "d69e2c3f21f191bb1f3c3ac9ee2743d7650201dff2c7b9b8101d3dec08157fad"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/assetResolver.luau",
+      "originalGitBlob": "7bc40f7c8501277a2273d5fcc4a0faa3c9f92b66",
+      "currentGitBlob": "dd7319a9145643ce2517662e3bbe021536f18ab5",
+      "sha256": "af59b9cc2bf535f413fdde2a9706db533de80fa2d58ce42291efe8b914975caa",
+      "adaptation": "Disable asset downloading; normal Roblox native asset IDs remain.",
+      "r13Sha256": "af59b9cc2bf535f413fdde2a9706db533de80fa2d58ce42291efe8b914975caa"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/colors.luau",
+      "originalGitBlob": "b865006343fb505611ba5d40b1609e0aad2d5abb",
+      "currentGitBlob": "b865006343fb505611ba5d40b1609e0aad2d5abb",
+      "sha256": "ce4e19ddde556c27bd11597e76bd4b0d2b75020a478e509a53e01c09c76cdf20",
+      "adaptation": null,
+      "r13Sha256": "ce4e19ddde556c27bd11597e76bd4b0d2b75020a478e509a53e01c09c76cdf20"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/constants.luau",
+      "originalGitBlob": "86811ffa2f000c510edadbe22f19201ee37cf26b",
+      "currentGitBlob": "a1d1bca06763d3fa871d05357c984dd8df5634fa",
+      "sha256": "786b743bbd5c372a2b7cd0bec6c1226da987cc1d077eaffa1bfa0018e3e88c29",
+      "adaptation": "Remove unused analytics product identifier; all visual constants unchanged. Vespera 0.1.0: public branding or neutral local showcase/type exports only.",
+      "r13Sha256": "88ccb1eef1c6a223f9cbebb1c56d4e7d3fd6ddd4d79c7c9e88aa5c3d7f755379"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/enums.luau",
+      "originalGitBlob": "0876dd77ea9f659214ae1be093c6b9f1688d2ed4",
+      "currentGitBlob": "0876dd77ea9f659214ae1be093c6b9f1688d2ed4",
+      "sha256": "af136d2b0dd7c7ab09db945d30210f02404b7ee65c946891760dc48713726704",
+      "adaptation": null,
+      "r13Sha256": "af136d2b0dd7c7ab09db945d30210f02404b7ee65c946891760dc48713726704"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/filesystem.luau",
+      "originalGitBlob": "fc704cc45cadfa9cad8bfe1cb2f531fc82ed378d",
+      "currentGitBlob": "a76b81b9864b0a5aa5b51eafd98e52997f651ded",
+      "sha256": "7fa3de488cbf76b54915aab6c78962ac1e17b0b197a1b4faad7154b5b6faacaf",
+      "adaptation": "Retain original Studio simulated instance-based storage only; strip native executor file branches.",
+      "r13Sha256": "7fa3de488cbf76b54915aab6c78962ac1e17b0b197a1b4faad7154b5b6faacaf"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/filesystemManager.luau",
+      "originalGitBlob": "9ef6736ec584c6843442f1ede0d246f5d6809330",
+      "currentGitBlob": "9ef6736ec584c6843442f1ede0d246f5d6809330",
+      "sha256": "6b8e54b6760a5832ccb90763768d3398aaf36dbed133e98694e29f2b30dddb5d",
+      "adaptation": null,
+      "r13Sha256": "6b8e54b6760a5832ccb90763768d3398aaf36dbed133e98694e29f2b30dddb5d"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/flagNames.luau",
+      "originalGitBlob": "d92429430e921ecc6aa5a4d97b91c36f9c599729",
+      "currentGitBlob": "d92429430e921ecc6aa5a4d97b91c36f9c599729",
+      "sha256": "b9d95f32989978f24e9be39e06e294aaa7a58e8d292db946ff3189edfaa046f8",
+      "adaptation": null,
+      "r13Sha256": "b9d95f32989978f24e9be39e06e294aaa7a58e8d292db946ff3189edfaa046f8"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/fontManager.luau",
+      "originalGitBlob": "bfc2564887853ed2d6dccd312fb956686efc8c85",
+      "currentGitBlob": "82fe4b563bb41a5618271a8dce32af0f330ed737",
+      "sha256": "995a82fc7557c06a7041af007badf50b0073395442e775c388b2faeec1c901bd",
+      "adaptation": "No host font cache/download; native font ID and fallback remain.",
+      "r13Sha256": "995a82fc7557c06a7041af007badf50b0073395442e775c388b2faeec1c901bd"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/functions.luau",
+      "originalGitBlob": "fb06a0a25ca718f11316f2f87c09eb0262b43c25",
+      "currentGitBlob": "fb06a0a25ca718f11316f2f87c09eb0262b43c25",
+      "sha256": "0a1a4bd9bd6bc90250dae98fe0ce5a4b0c7289f07be9a3909a3eaec6ad62bab2",
+      "adaptation": null,
+      "r13Sha256": "0a1a4bd9bd6bc90250dae98fe0ce5a4b0c7289f07be9a3909a3eaec6ad62bab2"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/heartbeat.luau",
+      "originalGitBlob": "fd53338b3842f22601334919e8cd2fc7d5b0be8f",
+      "currentGitBlob": "709d703bc120ba2c6f95f744cfb708b4519b9085",
+      "sha256": "b8d95a78bc2cefbad7733503e71c7f08ab8d51ccee8b08cce1fc2f89fd309439",
+      "adaptation": "No Sentivel/telemetry network heartbeat; native GUI animation Heartbeat remains.",
+      "r13Sha256": "b8d95a78bc2cefbad7733503e71c7f08ab8d51ccee8b08cce1fc2f89fd309439"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/iconCatalog.luau",
+      "originalGitBlob": "85f76cb60b3df6e132e8f657ff1368b2771382f3",
+      "currentGitBlob": "85f76cb60b3df6e132e8f657ff1368b2771382f3",
+      "sha256": "354bfda73804e12d71ba077dd5fe146022548d26a789546d618de44e4fe9af92",
+      "adaptation": null,
+      "r13Sha256": "354bfda73804e12d71ba077dd5fe146022548d26a789546d618de44e4fe9af92"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/image.luau",
+      "originalGitBlob": "f491a963b578f2484b03f9b9e6d1f412189af472",
+      "currentGitBlob": "dcea168c9a211fc418b85612c2d53080610241fc",
+      "sha256": "23a35cae21e716c37f3e242b4c16c9234cd3410fab5a8cfcec4262d4c16edf95",
+      "adaptation": "Preserve original native numeric/rbxasset images and avatars; named local icons unavailable.",
+      "r13Sha256": "23a35cae21e716c37f3e242b4c16c9234cd3410fab5a8cfcec4262d4c16edf95"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/imageCache.luau",
+      "originalGitBlob": "19d5d0682afe53312a4e17563566b048617caf5c",
+      "currentGitBlob": "dcc1bb66dd8cc33a1cbcab206d3df3704b6bad9c",
+      "sha256": "8c166bd405afd9ce21d439c2182da5e4545e4c1288d6f5b4960b790ab02ba171",
+      "adaptation": "No file/external image downloads.",
+      "r13Sha256": "8c166bd405afd9ce21d439c2182da5e4545e4c1288d6f5b4960b790ab02ba171"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/layouts.luau",
+      "originalGitBlob": "e223a65baf1c23518385f66290aecc15b79e7826",
+      "currentGitBlob": "b0fa2a1840db24d37231a35b7537bf35fd9d630f",
+      "sha256": "f17af7ba6503ee744fb3f3be584acc1c2d2470c9a06174e8506cd5aa77ac9005",
+      "adaptation": " R4: Top strip moved slightly downward and height expanded for comfortable native scrollbar spacing.",
+      "r13Sha256": "f17af7ba6503ee744fb3f3be584acc1c2d2470c9a06174e8506cd5aa77ac9005"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/liveWindows.luau",
+      "originalGitBlob": "84b170a24ccc793e56132092d165e87c6fc60990",
+      "currentGitBlob": "20711bdbadbf6c906a09fc44e59efd0a673c67ac",
+      "sha256": "43c27a327d0928c006168fb870b5f8f2ef30de4c1d17139f10e0de2cf5f42ef5",
+      "adaptation": "Module-local window ownership rather than shared executor environment. Vespera 0.1.0 measured structural optimization/lifecycle cleanup; see docs/PERFORMANCE.md.",
+      "r13Sha256": "bcc533f6fe7ec65fa51c80c9ed761502a7459a8d9dbc4ad7578f38efdf25091c"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/locale.luau",
+      "originalGitBlob": "000a61cbf306577b94b1e2390a3295acea00111c",
+      "currentGitBlob": "000a61cbf306577b94b1e2390a3295acea00111c",
+      "sha256": "43e8777b31137cf264dea6f48d0191fc02b822ca90031156a659a976c3d4fd0c",
+      "adaptation": null,
+      "r13Sha256": "43e8777b31137cf264dea6f48d0191fc02b822ca90031156a659a976c3d4fd0c"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/lockable.luau",
+      "originalGitBlob": "656944a0bcb4885dd1742f0b3f2ad3b96827fe27",
+      "currentGitBlob": "656944a0bcb4885dd1742f0b3f2ad3b96827fe27",
+      "sha256": "903a79b28a3555aa974ab235ffdcc7d1ba1349302f8a0c4bbf851a98c218d717",
+      "adaptation": null,
+      "r13Sha256": "903a79b28a3555aa974ab235ffdcc7d1ba1349302f8a0c4bbf851a98c218d717"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/log.luau",
+      "originalGitBlob": "2bfc8c95920bf2e49e0cc9405959a80ceec13d73",
+      "currentGitBlob": "2bfc8c95920bf2e49e0cc9405959a80ceec13d73",
+      "sha256": "cde67193c952b263b12d20ffcaa608495649a5649902e7ee483889adb67baa77",
+      "adaptation": null,
+      "r13Sha256": "cde67193c952b263b12d20ffcaa608495649a5649902e7ee483889adb67baa77"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/moveable.luau",
+      "originalGitBlob": "f09adcdb771c116a04982856003fa8c52728a131",
+      "currentGitBlob": "f09adcdb771c116a04982856003fa8c52728a131",
+      "sha256": "ce6fbeee031a7d3e91903628aaf82ae415d1efb702f356df05eb1fe06d300539",
+      "adaptation": null,
+      "r13Sha256": "ce6fbeee031a7d3e91903628aaf82ae415d1efb702f356df05eb1fe06d300539"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/network.luau",
+      "originalGitBlob": "6cf2d2c9147cea59ed88221221a4acf7a8e84549",
+      "currentGitBlob": "0090d0b4cf477c57ae4e24b9a1971c2c96cdc40c",
+      "sha256": "6ea4f0cae814855c75f87f339cdc3b464881faf692e99f086091f4b38b2b4be0",
+      "adaptation": "Outbound request provider disabled.",
+      "r13Sha256": "6ea4f0cae814855c75f87f339cdc3b464881faf692e99f086091f4b38b2b4be0"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/odometer.luau",
+      "originalGitBlob": "cbaaf7e849b8299021083cbad5f252c3e17dd984",
+      "currentGitBlob": "cbaaf7e849b8299021083cbad5f252c3e17dd984",
+      "sha256": "1f862b3eab9a26c0b2bf78c9728bdb37483e4921e43f9f5d163db23197e657eb",
+      "adaptation": null,
+      "r13Sha256": "1f862b3eab9a26c0b2bf78c9728bdb37483e4921e43f9f5d163db23197e657eb"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/ordering.luau",
+      "originalGitBlob": "347043d0802be38451b3b8ec8b1e90273dcd1877",
+      "currentGitBlob": "347043d0802be38451b3b8ec8b1e90273dcd1877",
+      "sha256": "2e8c4b88ab97b6c33518e72d699294d81e323fffa24e7475394f7df42f50f788",
+      "adaptation": null,
+      "r13Sha256": "2e8c4b88ab97b6c33518e72d699294d81e323fffa24e7475394f7df42f50f788"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/path.luau",
+      "originalGitBlob": "ec2a3e6285390f3a0cb71d3796b8ee518f7ffc90",
+      "currentGitBlob": "ec2a3e6285390f3a0cb71d3796b8ee518f7ffc90",
+      "sha256": "a33e50e972f7cb39bd7827487dd71a05646494bc7bf632a552190c5cc9aadcbe",
+      "adaptation": null,
+      "r13Sha256": "a33e50e972f7cb39bd7827487dd71a05646494bc7bf632a552190c5cc9aadcbe"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/persistence.luau",
+      "originalGitBlob": "d7c418e523bf984c0c7eae9c633199317fca6824",
+      "currentGitBlob": "d7c418e523bf984c0c7eae9c633199317fca6824",
+      "sha256": "0b120d86a7d3a4e52b160f13379ed77ddbd1d274954d236f90ff33d31c17bdf8",
+      "adaptation": null,
+      "r13Sha256": "0b120d86a7d3a4e52b160f13379ed77ddbd1d274954d236f90ff33d31c17bdf8"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/persistenceConfig.luau",
+      "originalGitBlob": "83e37f66ba312909f201345ea5b9fc09ef6d05cb",
+      "currentGitBlob": "83e37f66ba312909f201345ea5b9fc09ef6d05cb",
+      "sha256": "651e3f48f8bccb0c1731214c5ed629f512fda8b1a1d966d4540bdb2a0b1cd4c3",
+      "adaptation": null,
+      "r13Sha256": "651e3f48f8bccb0c1731214c5ed629f512fda8b1a1d966d4540bdb2a0b1cd4c3"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/persistencePaths.luau",
+      "originalGitBlob": "da04ce55e72ad6c617935a8a83ab63df35cacf3c",
+      "currentGitBlob": "da04ce55e72ad6c617935a8a83ab63df35cacf3c",
+      "sha256": "6680d3a42c5fa30cf94d7824cab749d56a636defe44e622c1457f07f0bc5f6dd",
+      "adaptation": null,
+      "r13Sha256": "6680d3a42c5fa30cf94d7824cab749d56a636defe44e622c1457f07f0bc5f6dd"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/persistenceSettings.luau",
+      "originalGitBlob": "57a7ac7efa4cc4b7ed29e71d153fe0f971bceee2",
+      "currentGitBlob": "2ce61137e3bb96ddce7c5b3bc0a05754d2747ea1",
+      "sha256": "e1f7a28d487ba0416b4115b64b46957438bdbfa62b2144f4b3b74ced243b4a86",
+      "adaptation": " R3: Persist only optional native keyboard search key in existing Studio local simulated configuration, with safe default None.",
+      "r13Sha256": "e1f7a28d487ba0416b4115b64b46957438bdbfa62b2144f4b3b74ced243b4a86"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/persistenceWrite.luau",
+      "originalGitBlob": "69f77eca982bbf533e43bf188edda6b34bcde5ac",
+      "currentGitBlob": "69f77eca982bbf533e43bf188edda6b34bcde5ac",
+      "sha256": "746a5bb1fd03874c30de854c3569b556fd5c01fc1169f404b356c4c036001c12",
+      "adaptation": null,
+      "r13Sha256": "746a5bb1fd03874c30de854c3569b556fd5c01fc1169f404b356c4c036001c12"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/pointer.luau",
+      "originalGitBlob": "b05179d5125542507844ef539afe57c6fc5357ee",
+      "currentGitBlob": "b05179d5125542507844ef539afe57c6fc5357ee",
+      "sha256": "9aff66a501206d2aee48aaf9b9308d6abb6de40c6c4e90986f5725ff906852a3",
+      "adaptation": null,
+      "r13Sha256": "9aff66a501206d2aee48aaf9b9308d6abb6de40c6c4e90986f5725ff906852a3"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/pointerDrag.luau",
+      "originalGitBlob": "462047aee3988e375b8c0e46ed10a06d68139837",
+      "currentGitBlob": "462047aee3988e375b8c0e46ed10a06d68139837",
+      "sha256": "b25689175bd6f85185f90141a1dc23b3ce57fcb3cdc963eaab78c41b08c15780",
+      "adaptation": null,
+      "r13Sha256": "b25689175bd6f85185f90141a1dc23b3ce57fcb3cdc963eaab78c41b08c15780"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/runtime.luau",
+      "originalGitBlob": "964a90784030b7bf71e9bf0a1009ae6ce8ee1a32",
+      "currentGitBlob": "f8a0135cfb191b1d91f40d11a805a1d3bf723ef4",
+      "sha256": "6cfadfe9d68b21e00d0517d8cf6423bd896a9dc6b2c9d2dc418ee9900e54b244",
+      "adaptation": "Require Studio client; native PlayerGui only; secure/executor mode disabled. Vespera 0.1.0: public branding or neutral local showcase/type exports only.",
+      "r13Sha256": "86895b42fcf6dc0524bd78c398423b9ea603590bc1c96af674485d42623c38aa"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/services.luau",
+      "originalGitBlob": "65923606bfa15acbe28794b90f6f6e68d01c8e9e",
+      "currentGitBlob": "1732ab24302dd61ce87b683f606435c626286509",
+      "sha256": "172672cbb7d00c2c882586b7d9d2073cf64c4406275e6a30c1e22f962912841f",
+      "adaptation": "Use ordinary native GetService; no executor reference cloning.",
+      "r13Sha256": "172672cbb7d00c2c882586b7d9d2073cf64c4406275e6a30c1e22f962912841f"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/sia.luau",
+      "originalGitBlob": "73dac547994895118df420ccede7019022993d56",
+      "currentGitBlob": "d0c6659063a1c5f53352245ba9f5c9c61cd2d545",
+      "sha256": "bb4f76ce55620d8f6ca295a458c36ac00e76995405e017d4c125a97a75f84e49",
+      "adaptation": "Analytics neutralized; window never calls this stub.",
+      "r13Sha256": "bb4f76ce55620d8f6ca295a458c36ac00e76995405e017d4c125a97a75f84e49"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/textMetrics.luau",
+      "originalGitBlob": "05d6432758724b5ad72f38d339e10a25ba75998f",
+      "currentGitBlob": "05d6432758724b5ad72f38d339e10a25ba75998f",
+      "sha256": "1b1bc2c0ebe4389e262e174974c90f114294aba3d04c811ed19119913aac0e32",
+      "adaptation": null,
+      "r13Sha256": "1b1bc2c0ebe4389e262e174974c90f114294aba3d04c811ed19119913aac0e32"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/valueEvents.luau",
+      "originalGitBlob": "203c3c68d18bd6846e35249eb7b0c6fbba507cc4",
+      "currentGitBlob": "203c3c68d18bd6846e35249eb7b0c6fbba507cc4",
+      "sha256": "205fc0f9338f9f7e35aef559ddb126220e2bf604cfc9e097feceb8a03b913f09",
+      "adaptation": null,
+      "r13Sha256": "205fc0f9338f9f7e35aef559ddb126220e2bf604cfc9e097feceb8a03b913f09"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/variables.luau",
+      "originalGitBlob": "c4885172025c845c904e54a5a9f7275d11070741",
+      "currentGitBlob": "c4885172025c845c904e54a5a9f7275d11070741",
+      "sha256": "53dd67130f82009f634aa8fb2e53b6d271ccd1d4b922042850275fdd2ce1dfce",
+      "adaptation": null,
+      "r13Sha256": "53dd67130f82009f634aa8fb2e53b6d271ccd1d4b922042850275fdd2ce1dfce"
+    },
+    {
+      "path": "packages/vespera-ui/src/utility/windowSizing.luau",
+      "originalGitBlob": "91cbbfdacbc999ce97d9bd55a0908d58b3dc5a4d",
+      "currentGitBlob": "91cbbfdacbc999ce97d9bd55a0908d58b3dc5a4d",
+      "sha256": "705354ee25d167eac8c9b1eb3f60733496516377e93c4bf85a0d1bd5cf9a2fb4",
+      "adaptation": null,
+      "r13Sha256": "705354ee25d167eac8c9b1eb3f60733496516377e93c4bf85a0d1bd5cf9a2fb4"
+    }
+  ],
+  "embeddedCoreAndShowcaseScripts": 86,
+  "verification": {
+    "compiler": "Official Luau 0.751 --null",
+    "packageExampleFixtureCompiled": 89,
+    "structuralChartSmoke": "PASS 12 chart constructors, 200000 bounded curve checks, 94 gradient strips",
+    "pairedStructuralPerformance": "PASS exact search score/survivor/color parity; see docs/PERFORMANCE.md and raw results",
+    "nativeStudio": "Optimized branded and native compare place runtime pending"
+  },
+  "optionalNebula": "Excluded entirely from public/core distribution. Separate optional CC BY-NC pack not bundled.",
+  "assets": {
+    "hero": {
+      "path": "assets/vespera-hero.png",
+      "sha256": "d3f0e4e8fd8b7b479a3aef4cb26b59eb1df1a9014254d39dae8b21b0f215fae4",
+      "origin": "Original user-approved Vespera artwork, not screenshot"
+    }
+  }
+}
