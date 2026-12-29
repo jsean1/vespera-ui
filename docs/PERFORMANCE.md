@@ -1,6 +1,6 @@
 # Performance
 
-Vespera UI 0.1.0 includes targeted, measured structural optimizations relative to its verified Rayfield Gen2-derived R13 baseline. This is not a claim that Vespera is the fastest possible Roblox UI framework, nor a native frame-rate benchmark. Public source remains readable and editable; there is no minification or obfuscation.
+Vespera UI 0.1.0 includes targeted, measured structural optimizations relative to its verified Rayfield Gen2-derived R13 baseline. Structural results are not native frame-rate measurements.
 
 ## What changed
 
@@ -17,11 +17,11 @@ Vespera UI 0.1.0 includes targeted, measured structural optimizations relative t
 | Info geometry | Reposition on every title opacity sample during reveal | Reposition only when the visibility threshold changes; other geometry signals unchanged |
 | Delayed motion cleanup | A delayed UI completion could outlive Unload | Guard stale callbacks; destroy completed transition Tweens |
 
-The existing viewport reconciliation Heartbeat remains as a correctness backstop; the original native motion, palette, chart geometry, controls and approved feature layout are unchanged. Native chart hover marks already reuse instances, and the original chart renderer coalesces size/data changes. We deliberately do not introduce unverified geometry pooling or a global theme rewrite.
+The existing viewport reconciliation Heartbeat remains as a correctness backstop; native motion, palette, chart geometry, controls and layout are unchanged. Native chart hover marks already reuse instances, and the original chart renderer coalesces size/data changes. No geometry pooling or global theme rewrite.
 
 ## Measured structural results
 
-Executed the exact R13 baseline function bodies saved under `tests/baselines/` and the actual optimized bodies from the package using the official **Luau CLI 0.751** on the attached cloud execution environment. Each workload alternates baseline and optimized execution order; **3 warmups, 9 measured trials** per version. Median and nearest-rank p95 are CPU timing of the structural model, not Roblox native engine time. The benchmark asserts state/output equivalence and actual operation counts. Raw output: [performance-structural-results.txt](performance-structural-results.txt).
+Executed the exact R13 baseline function bodies saved under `tests/baselines/` and the actual optimized bodies from the package using the official **Luau CLI 0.751** in a Linux execution environment. Each workload alternates baseline and optimized execution order; **3 warmups, 9 measured trials** per version. Median and nearest-rank p95 are CPU timing of the structural model, not Roblox native engine time. The benchmark asserts state/output equivalence and actual operation counts. Raw output: [performance-structural-results.txt](performance-structural-results.txt).
 
 | Workload | Baseline p50 / p95 | Optimized p50 / p95 | Notes |
 |---|---:|---:|---|

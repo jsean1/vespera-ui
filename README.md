@@ -3,13 +3,21 @@
 </p>
 
 <h1 align="center">Vespera UI</h1>
-<p align="center"><strong>A refined, native UI toolkit for Roblox Studio.</strong></p>
-<p align="center">Compose interfaces, visualize data, and build interactive workflows with Luau.</p>
+<p align="center"><strong>Native Luau UI toolkit for Roblox Studio.</strong></p>
 
 <p align="center">
   <a href="https://github.com/jsean1/vespera-ui/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/jsean1/vespera-ui/actions/workflows/ci.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="Core license MPL-2.0" src="https://img.shields.io/badge/core-MPL--2.0-blue"></a>
-  <img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-violet">
+  <a href="CHANGELOG.md"><img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-blueviolet"></a>
+  <a href="https://luau.org/"><img alt="Luau" src="https://img.shields.io/badge/language-Luau-00A2FF"></a>
+  <a href="https://create.roblox.com/docs/studio"><img alt="Roblox Studio" src="https://img.shields.io/badge/platform-Roblox%20Studio-335FFF"></a>
+</p>
+<p align="center">
+  <a href="docs/api.md"><img alt="12 native chart types" src="https://img.shields.io/badge/charts-12-0891B2"></a>
+  <a href="docs/PERFORMANCE.md"><img alt="Performance benchmarks" src="https://img.shields.io/badge/performance-benchmarks-10B981"></a>
+  <a href="https://github.com/SiriusSoftwareLtd/rayfield-gen2"><img alt="Adapted from Rayfield Gen2" src="https://img.shields.io/badge/derived%20from-Rayfield%20Gen2-475569"></a>
+  <a href="https://github.com/jsean1/rblx-ethereal-ui"><img alt="Charts from Ethereal V15" src="https://img.shields.io/badge/chart%20credit-Ethereal%20V15-7C3AED"></a>
+  <a href="licenses/ETHEREAL-CHART-MIT.txt"><img alt="Chart source MIT attribution" src="https://img.shields.io/badge/chart%20source-MIT-64748B"></a>
 </p>
 
 ## Interface preview
@@ -20,7 +28,7 @@
 
 *Illustrative interface preview (AI-generated; not a Roblox Studio screenshot).*
 
-Vespera UI is an independent Studio-native adaptation of Rayfield Gen2, extended with a responsive interface, workflow and progress components, profile customization, grouped search, and all twelve native Ethereal V15 chart types. It is intended for **local Roblox Studio UI development and prototyping**; no executor, remote code loader, telemetry, or live game automation is included.
+Studio-client UI library derived from Rayfield Gen2 with Ethereal V15 charts. No executor, remote code loader, telemetry or live gameplay automation.
 
 ## Features
 
@@ -35,7 +43,7 @@ Vespera UI is an independent Studio-native adaptation of Rayfield Gen2, extended
 
 ### Open the Studio showcase
 
-Download the release place when published, or build it locally with [Rojo](https://rojo.space/):
+Build with [Rojo](https://rojo.space/):
 
 ```sh
 git clone https://github.com/jsean1/vespera-ui.git
@@ -43,13 +51,13 @@ cd vespera-ui
 rojo build default.project.json -o Vespera-UI.rbxlx
 ```
 
-Open the generated place in Roblox Studio and press **Play**. The default project mounts the complete interactive showcase. To build the smaller quick-start example:
+Open the place in Studio and press **Play**. Minimal example:
 
 ```sh
 rojo build quickstart.project.json -o Vespera-QuickStart.rbxlx
 ```
 
-The project maps `packages/vespera-ui/src` to a ModuleScript named `VesperaUI` in ReplicatedStorage. It is a Studio-client package; requiring it in a live experience or a server Script is intentionally unsupported.
+Rojo maps the package to `ReplicatedStorage.VesperaUI`. Studio client Play only.
 
 ### Create your own interface
 
@@ -97,7 +105,7 @@ home:CreateButton({
 window:Navigate(home)
 ```
 
-Explore the [API overview](docs/api.md), [architecture](docs/architecture.md), [Studio examples](examples/studio/) and [testing guide](docs/testing.md) and [performance results](docs/PERFORMANCE.md).
+[API](docs/api.md) · [Architecture](docs/architecture.md) · [Examples](examples/studio/) · [Tests](docs/testing.md) · [Performance](docs/PERFORMANCE.md)
 
 ## Repository structure
 
@@ -108,7 +116,7 @@ vespera-ui/
 │       └── src/                  Native UI core and modules
 ├── examples/studio/              Quick start and full showcase
 ├── docs/                         API, architecture, testing, media guide
-├── assets/                       Original project artwork and real screenshots
+├── assets/                       Hero artwork and interface illustration
 ├── tests/                        Structural chart harness and Studio smoke fixture
 ├── licenses/                     Separate MIT renderer attribution
 ├── scripts/                      Local verification
@@ -117,7 +125,7 @@ vespera-ui/
 └── quickstart.project.json      Minimal Studio project (Rojo)
 ```
 
-The package/examples/docs separation is inspired by the organization of [xyflow](https://github.com/xyflow/xyflow), not a direct React/TypeScript port.
+Repository layout inspired by [xyflow](https://github.com/xyflow/xyflow); native Luau implementation.
 
 ## Verify and contribute
 
@@ -127,12 +135,12 @@ Use the pinned official [Luau 0.751 tools](https://github.com/luau-lang/luau/rel
 python scripts/check.py /path/to/luau-tools
 ```
 
-The check compiles the core and examples plus the optional Studio smoke fixture, then runs the chart structural test. Studio rendering and physical input must be tested separately; see [testing](docs/testing.md).
+Compiles the source, examples and native fixtures; executes structural chart and performance tests. Studio rendering/input tests are separate.
 
-Feedback and contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
+[Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 
 ## License and attribution
 
-The Rayfield-derived core is covered by the **Mozilla Public License 2.0**, with original notices preserved. The separately identified Ethereal V15 chart renderer retains its MIT attribution. Vespera UI is an independent adaptation, not affiliated with or endorsed by the upstream projects. The optional noncommercial Nebula icon reference pack is **not included** in this repository or core place.
+Rayfield-derived core: MPL-2.0. Ethereal V15 chart renderer: MIT. Original notices preserved. Independent adaptation, not endorsed by upstream projects. Noncommercial Nebula icon pack excluded.
 
 See [LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [SOURCE_MANIFEST.json](SOURCE_MANIFEST.json) for precise provenance.
