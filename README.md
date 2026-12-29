@@ -141,6 +141,11 @@ Compiles the source, examples and native fixtures; executes structural chart and
 
 ## License and attribution
 
+[![Core MPL-2.0](https://img.shields.io/badge/core-MPL--2.0-blue)](LICENSE)
+[![Chart source MIT](https://img.shields.io/badge/chart%20source-MIT-64748B)](licenses/ETHEREAL-CHART-MIT.txt)
+[![Rayfield Gen2](https://img.shields.io/badge/source-Rayfield%20Gen2-475569)](https://github.com/SiriusSoftwareLtd/rayfield-gen2)
+[![Ethereal V15](https://img.shields.io/badge/chart%20credit-Ethereal%20V15-7C3AED)](https://github.com/jsean1/rblx-ethereal-ui)
+
 Rayfield-derived core: MPL-2.0. Ethereal V15 chart renderer: MIT. Original notices preserved. Independent adaptation, not endorsed by upstream projects. Noncommercial Nebula icon pack excluded.
 
 See [LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [SOURCE_MANIFEST.json](SOURCE_MANIFEST.json) for precise provenance.
