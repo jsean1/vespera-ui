@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/vespera-hero.png" alt="Vespera UI — original Vespera UI atmospheric artwork" width="100%" />
+  <img src="assets/vespera-hero-telescope.png" alt="Vespera UI — original Vespera UI atmospheric artwork" width="100%" />
 </p>
 
 <h1 align="center">Vespera UI</h1>
@@ -23,7 +23,7 @@
 ## Interface preview
 
 <p align="center">
-  <img src="assets/vespera-ui-illustration.png" alt="Illustrative Vespera UI interface preview" width="100%" />
+  <img src="assets/vespera-ui-telescope.png" alt="Illustrative Vespera UI interface preview" width="100%" />
 </p>
 
 *Illustrative interface preview (AI-generated; not a Roblox Studio screenshot).*

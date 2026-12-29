@@ -1,3 +1,6 @@
 # Vespera UI media
 
-This directory contains original project hero artwork and an AI-generated illustrative interface preview (not a Studio screenshot). Any actual screenshot added here must be a privacy-checked branded Studio capture. See [media guide](../docs/media.md).
+- [Telescope hero](vespera-hero-telescope.png): original project artwork.
+- [Interface illustration](vespera-ui-telescope.png): AI-generated; not a Studio screenshot.
+
+Previous filenames remain compatible aliases. See [media guide](../docs/media.md).
