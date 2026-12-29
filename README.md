@@ -14,10 +14,9 @@
 
 ## Interface preview
 
-*Actual Roblox Studio screenshots and a recorded preview will be added after capture. The hero above is original project artwork.*
+*An actual Roblox Studio screenshot will be added after capture. The hero above is original project artwork.*
 
 <!-- SCREENSHOT_SLOT: Insert an actual, privacy-checked Roblox Studio screenshot here after capture. -->
-<!-- VIDEO_SLOT: Insert an actual recorded Studio preview/link here after capture; no placeholder clips. -->
 
 Vespera UI is an independent Studio-native adaptation of Rayfield Gen2, extended with a responsive interface, workflow and progress components, profile customization, grouped search, and all twelve native Ethereal V15 chart types. It is intended for **local Roblox Studio UI development and prototyping**; no executor, remote code loader, telemetry, or live game automation is included.
 
